@@ -1,7 +1,7 @@
 
-import ToDoData from './toDoData'
+import ToDoData from './ToDoData'
 import './toDo.css'
-import ToDoNew from './toDoNew'
+import ToDoNew from './ToDoNew'
 import reactLogo from '../../assets/react.svg'
 import { useState } from 'react'
 
