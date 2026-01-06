@@ -10,7 +10,7 @@ import RegisterPage from './pages/register.jsx';
 import UserPage from './pages/user.jsx';
 import BookPage from './pages/book.jsx';
 import './styles/global.css'
-import ToDoAPP from './components/toDo/toDoApp.jsx';
+import ToDoAPP from './components/toDo/ToDoApp.jsx';
 import ErrorPage from './pages/error.jsx';
 import { AuthWrapper } from './components/context/authContext.jsx';
 import PrivateRoute from './pages/privateRoute.jsx';
